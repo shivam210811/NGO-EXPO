@@ -1,0 +1,16 @@
+# Node (frontend/backend if node)
+node_modules/
+dist/
+build/
+.env
+.DS_Store
+.vscode/
+
+# Python (if backend is python)
+__pycache__/
+*.pyc
+venv/
+
+# Logs
+logs/
+*.log
